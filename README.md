@@ -4,6 +4,13 @@ I'm a software developer in Bangkok. I build and ship my own products through my
 
 [Read my portfolio case studies](https://puditc.github.io)
 
+<p>
+  <a href="https://puditc.github.io"><img src="https://img.shields.io/badge/Portfolio-24588F?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio"></a>
+  <a href="https://crafnia.com"><img src="https://img.shields.io/badge/Crafnia-6842A5?style=for-the-badge" alt="Crafnia"></a>
+  <a href="https://www.linkedin.com/in/pudit-chokmeesuk-4963ab22b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://gitlab.com/oampudit"><img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab"></a>
+</p>
+
 ## Shipped
 
 | Product | What it does | Stack |
@@ -22,11 +29,69 @@ I'm a software developer in Bangkok. I build and ship my own products through my
 - [ask-any-ai](https://github.com/PuditC/ask-any-ai) — A zero-dependency Node.js CLI that lets one AI coding CLI ask others for a second opinion. Includes docs and tests.
 - [Fusefoot Alley](https://github.com/PuditC/multiPlayBomberMan) — A multiplayer game prototype built with Unity and Mirror.
 
-## Stack
+## My Tech Stack
 
-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="18" height="18" alt="TypeScript"> **Web** · React + Vite, TypeScript, Angular
-- <img src="https://raw.githubusercontent.com/devicons/devicon/00f02ef57fb7601fd1ddcc2fe6fe670fef3ae3e4/icons/flutter/flutter-original.svg" width="18" height="18" alt="Flutter"> **Apps and games** · Flutter/Dart, Swift/SwiftUI, Unity (C#)
-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="18" height="18" alt="C#"> **Backend and data** · C#/.NET, Node.js, SQL (Oracle, PostgreSQL), Firebase (Hosting, Firestore, Cloud Functions, Auth)
+<details open>
+  <summary><strong>Languages</strong></summary>
+  <p>
+    <a href="https://dotnet.microsoft.com/en-us/languages/csharp"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="32" height="32"></a>
+    <a href="https://dart.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="32" height="32"></a>
+    <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="32" height="32"></a>
+    <a href="https://tc39.es/ecma262/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="32" height="32"></a>
+    <a href="https://www.swift.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="32" height="32"></a>
+  </p>
+</details>
+
+<details open>
+  <summary><strong>Frameworks &amp; Libraries</strong></summary>
+  <p>
+    <a href="https://angular.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" width="32" height="32"></a>
+    <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="32" height="32"></a>
+    <a href="https://vite.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="32" height="32"></a>
+    <a href="https://flutter.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="32" height="32"></a>
+    <a href="https://dotnet.microsoft.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" width="32" height="32"></a>
+    <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="32" height="32"></a>
+    <a href="https://unity.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" width="32" height="32"></a>
+  </p>
+</details>
+
+<details open>
+  <summary><strong>Web</strong></summary>
+  <p>
+    <a href="https://html.spec.whatwg.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="32" height="32"></a>
+    <a href="https://www.w3.org/Style/CSS/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="32" height="32"></a>
+  </p>
+</details>
+
+<details open>
+  <summary><strong>Cloud &amp; Backend</strong></summary>
+  <p>
+    <a href="https://firebase.google.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" width="32" height="32"></a>
+    <a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="32" height="32"></a>
+  </p>
+</details>
+
+<details open>
+  <summary><strong>Databases</strong></summary>
+  <p>
+    <a href="https://www.oracle.com/database/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle Database" width="32" height="32"></a>
+    <a href="https://www.microsoft.com/en-us/sql-server/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" width="32" height="32"></a>
+    <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="32" height="32"></a>
+  </p>
+</details>
+
+<details open>
+  <summary><strong>Tools &amp; Version Control</strong></summary>
+  <p>
+    <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="32" height="32"></a>
+    <a href="https://github.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="32" height="32"></a>
+    <a href="https://gitlab.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab" width="32" height="32"></a>
+    <a href="https://github.com/features/actions"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="32" height="32"></a>
+    <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="32" height="32"></a>
+    <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="32" height="32"></a>
+    <a href="https://developer.apple.com/xcode/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xcode/xcode-original.svg" alt="Xcode" width="32" height="32"></a>
+  </p>
+</details>
 
 ## Contact
 
@@ -34,11 +99,9 @@ I'm a software developer in Bangkok. I build and ship my own products through my
 
 I'm also a fitness coach and run [FitActo](https://fitacto.com).
 
-<details>
-<summary>GitHub stats</summary>
+## GitHub stats
 
-![GitHub stats for PuditC](https://github-stats-extended.vercel.app/api?username=puditc&count_private=true&show_icons=true&theme=default)
-
-[![Top languages for PuditC](https://github-stats-extended.vercel.app/api/top-langs/?username=puditc)](https://github.com/stats-organization/github-stats-extended)
-
-</details>
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=puditc&count_private=true&show_icons=true&theme=default" alt="GitHub stats for PuditC" align="top">
+  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=puditc" alt="Top languages for PuditC" align="top"></a>
+</p>
