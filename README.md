@@ -1,6 +1,6 @@
 # Pudit Chokmeesuk (Oam)
 
-I'm a software developer in Bangkok. I build and ship my own products through my studio, [Crafnia](https://crafnia.com), and do freelance web work. My background is in C#/.NET, Oracle Database (PL/SQL), Angular and TypeScript.
+I'm a senior software developer at PTT Digital Solutions in Bangkok, with seven years in IT and five building software. I build and ship systems end to end, from database schemas to the runbooks I'll need in year two. Outside work, I run [Crafnia](https://crafnia.com) and build websites for clients.
 
 [Read my portfolio case studies](https://puditc.github.io)
 
@@ -10,6 +10,14 @@ I'm a software developer in Bangkok. I build and ship my own products through my
   <a href="https://www.linkedin.com/in/pudit-chokmeesuk-4963ab22b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="https://gitlab.com/oampudit"><img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab"></a>
 </p>
+
+## Experience
+
+| Role and company | Dates | Impact |
+| --- | --- | --- |
+| Senior software developer, PTT Digital Solutions | Nov 2023–present | Primary developer of an Azure platform tracking about 130,000 assets. Cut average name search time in production from 121 s to 1.6 s. |
+| Software developer, Bangkok Life Assurance | Apr 2021–Nov 2023 | Led up to three developers rebuilding the group-insurance sales workflow. |
+| System engineer, BizCon Solutions | Aug 2019–Jan 2021 | Managed Windows Server, Active Directory and Exchange for a stock exchange and insurers. |
 
 ## Shipped
 
@@ -24,10 +32,10 @@ I'm a software developer in Bangkok. I build and ship my own products through my
 
 ## Code you can read
 
-- [Cinder Vector](https://github.com/PuditC/SpaceShipGame-JS) — An over-the-top arcade shooter with procedural graphics and synthesised audio, written in vanilla JavaScript with no dependencies.
+- [Cinder Vector](https://github.com/PuditC/CinderVector) — An over-the-top arcade shooter with procedural graphics and synthesised audio, written in vanilla JavaScript with no dependencies.
 - [Minesweeper](https://github.com/PuditC/Minesweeper) — Pure TypeScript game logic with Vitest tests and a CI workflow for GitHub Pages.
 - [ask-any-ai](https://github.com/PuditC/ask-any-ai) — A zero-dependency Node.js CLI that lets one AI coding CLI ask others for a second opinion. Includes docs and tests.
-- [Fusefoot Alley](https://github.com/PuditC/multiPlayBomberMan) — A multiplayer game prototype built with Unity and Mirror.
+- [Fusefoot Alley](https://github.com/PuditC/FusefootAlley) — A multiplayer game prototype built with Unity and Mirror.
 
 ## My Tech Stack
 
@@ -66,6 +74,7 @@ I'm a software developer in Bangkok. I build and ship my own products through my
 <details open>
   <summary><strong>Cloud &amp; Backend</strong></summary>
   <p>
+    <a href="https://azure.microsoft.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Azure" width="32" height="32"></a>
     <a href="https://firebase.google.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" width="32" height="32"></a>
     <a href="https://cloud.google.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="32" height="32"></a>
   </p>
