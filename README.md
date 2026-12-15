@@ -1,119 +1,44 @@
-### Hi there 👋
+# Pudit Chokmeesuk (Oam)
 
-I'm Pudit Chokmeesuk (Oam), a software developer with experience in C# .NET Framework, Oracle Database (PL/SQL), Flutter (Dart), Firebase, Angular, TypeScript, HTML, and CSS.
+I'm a software developer in Bangkok. I build and ship my own products through my studio, [Crafnia](https://crafnia.com), and do freelance web work. My background is in C#/.NET, Oracle Database (PL/SQL), Angular and TypeScript.
 
-[![Github Badge](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oampudit)
-[![GitLab Badge](https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/oampudit)
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pudit-chokmeesuk-4963ab22b)
+[Read my portfolio case studies](https://puditc.github.io)
 
-<br>
+## Shipped
 
-<a id="tech"></a>
+| Product | What it does | Stack |
+| --- | --- | --- |
+| [MysteryAgents](https://mysteryagents.crafnia.com) | Social deduction party game. Pass one device around offline or join an online room for 3–10 players with voice chat. | Flutter web, Firebase Cloud Functions for server logic |
+| [BlockClock](https://blockclock.crafnia.com) | A real-time Bitcoin clock and dashboard. | React |
+| [AltClock](https://altclock.crafnia.com) | A satirical altcoin price clock in English and Thai. | React |
+| [FitCalc](https://fitcalc.crafnia.com) | Fitness calculators and long-form guides. | Static HTML, zero-dependency build script |
 
-<details open>
-  <summary>🚀 
-    <strong>My Tech Stack</strong>:
-  </summary>
-  
-  <br>
+**In development** · [Essio](https://essio.crafnia.com) is a voice notes app for iPhone and Apple Watch that transcribes and summarises recordings. I'm building the watch companion in Swift/SwiftUI.
 
-<details open>
-  <summary>
-    <strong>Programming Languages</strong> 
-  </summary>
+## Code you can read
 
-  <br>
-<a style="text-decoration: none;" href="https://docs.microsoft.com/en-us/dotnet/csharp/"> 
-   <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" alt="csharp" width="32" height="32" />
-  </a>
-<a style="text-decoration: none;" href="https://dart.dev/"> 
-   <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" alt="dart" width="32" height="32" />
-  </a>
-<a style="text-decoration: none;" href="https://www.typescriptlang.org/"> 
-   <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" alt="typescript" width="32" height="32" />
-  </a>
-</details>
+- [Cinder Vector](https://github.com/PuditC/SpaceShipGame-JS) — An over-the-top arcade shooter with procedural graphics and synthesised audio, written in vanilla JavaScript with no dependencies.
+- [Minesweeper](https://github.com/PuditC/Minesweeper) — Pure TypeScript game logic with Vitest tests and a CI workflow for GitHub Pages.
+- [ask-any-ai](https://github.com/PuditC/ask-any-ai) — A zero-dependency Node.js CLI that lets one AI coding CLI ask others for a second opinion. Includes docs and tests.
+- [Fusefoot Alley](https://github.com/PuditC/multiPlayBomberMan) — A multiplayer game prototype built with Unity and Mirror.
 
-<details open>
- <summary>
-    <strong>Frameworks & Libraries</strong> 
- </summary>
+## Stack
 
- <br>
+- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="18" height="18" alt="TypeScript"> **Web** · React + Vite, TypeScript, Angular
+- <img src="https://raw.githubusercontent.com/devicons/devicon/00f02ef57fb7601fd1ddcc2fe6fe670fef3ae3e4/icons/flutter/flutter-original.svg" width="18" height="18" alt="Flutter"> **Apps and games** · Flutter/Dart, Swift/SwiftUI, Unity (C#)
+- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="18" height="18" alt="C#"> **Backend and data** · C#/.NET, Node.js, SQL (Oracle, PostgreSQL), Firebase (Hosting, Firestore, Cloud Functions, Auth)
 
- <a style="text-decoration: none;" href="https://angular.io/"> 
-   <img src="https://github.com/devicons/devicon/blob/master/icons/angularjs/angularjs-original.svg" alt="angular" width="32" height="32" />
- </a>
- <a style="text-decoration: none;" href="https://flutter.dev/"> 
-  <img src="https://github.com/devicons/devicon/blob/00f02ef57fb7601fd1ddcc2fe6fe670fef3ae3e4/icons/flutter/flutter-original.svg" alt="flutter" width="32" height="32"/>
- </a>
-</details>
+## Contact
 
-<details open>
- <summary>
-    <strong>Web Technologies</strong> 
- </summary>
+[LinkedIn](https://www.linkedin.com/in/pudit-chokmeesuk-4963ab22b) · [GitLab](https://gitlab.com/oampudit)
 
- <br>
+I'm also a fitness coach and run [FitActo](https://fitacto.com).
 
- <a style="text-decoration: none;" href="https://www.w3schools.com/html/"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="32" height="32" />
- </a>
- <a style="text-decoration: none;" href="https://www.w3schools.com/css/"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="32" height="32" />
-</a>
+<details>
+<summary>GitHub stats</summary>
 
-</details>
-<details open>
- <summary>
-    <strong>Databases</strong> 
- </summary>
- <br>
- <a style="text-decoration:none" href="https://www.oracle.com/database/"> 
-    <img src="https://github.com/devicons/devicon/blob/master/icons/oracle/oracle-original.svg" alt="oracle" width="32" height="32" />
-    <img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" alt="mssql" width="32" height="32" />
-   
- </a>
- </a>
-</details>
+![GitHub stats for PuditC](https://github-stats-extended.vercel.app/api?username=puditc&count_private=true&show_icons=true&theme=default)
 
-<details open>
-  <summary>
-   <strong>Version Control Systems</strong> 
-  </summary>
-<br>
- <a style="text-decoration: none;" href="https://git-scm.com"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="32" height="32" />
- </a>
- <a style="text-decoration: none;" href="https://github.com/"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="32" height="32" />
- </a>
- <a style="text-decoration: none;" href="https://gitlab.com/"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="32" height="32" />
- </a>
-</details>
-<br>
-<details open>
-  <summary>
-   <strong>Other Skills</strong> 
- </summary>
-</details>
-</details>
-<br>
+[![Top languages for PuditC](https://github-stats-extended.vercel.app/api/top-langs/?username=puditc)](https://github.com/stats-organization/github-stats-extended)
 
-             
-             
- <details open>
-  <summary>
-    <strong>My GitHub stats</strong> 
-  </summary>
- <br>
- 
-![OamPudit' GitHub stats](https://github-stats-extended.vercel.app/api?username=puditc&count_private=true&show_icons=true&theme=default)
-
-<br>
- 
- [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=puditc)](https://github.com/stats-organization/github-stats-extended)
-
- <br>
 </details>
