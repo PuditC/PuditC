@@ -1,6 +1,6 @@
 # Pudit Chokmeesuk (Oam)
 
-I'm a senior software developer at PTT Digital Solutions in Bangkok, with seven years in IT and five building software. I build and ship systems end to end, from database schemas to the runbooks I'll need in year two. Outside work, I run [Crafnia](https://crafnia.com) and build websites for clients.
+I'm a senior software developer in Bangkok, with seven years in IT and five building software. I build and ship systems end to end, from database schemas to the runbooks I'll need in year two. Outside work, I run [Crafnia](https://crafnia.com) and build websites for clients.
 
 [Read my portfolio case studies](https://puditc.github.io)
 
