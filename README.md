@@ -11,14 +11,6 @@ I'm a senior software developer in Bangkok, with seven years in IT and five buil
   <a href="https://gitlab.com/oampudit"><img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab"></a>
 </p>
 
-## Experience
-
-| Role and company | Dates | Impact |
-| --- | --- | --- |
-| Senior software developer, PTT Digital Solutions | Nov 2023–present | Primary developer of an Azure platform tracking about 130,000 assets. Cut average name search time in production from 121 s to 1.6 s. |
-| Software developer, Bangkok Life Assurance | Apr 2021–Nov 2023 | Led up to three developers rebuilding the group-insurance sales workflow. |
-| System engineer, BizCon Solutions | Aug 2019–Jan 2021 | Managed Windows Server, Active Directory and Exchange for a stock exchange and insurers. |
-
 ## Shipped
 
 | Product | What it does | Stack |
